@@ -1,0 +1,13 @@
+{
+  "service": "portfolio-proof-service",
+  "versioning": "semver",
+  "environments": ["dev", "staging", "prod"],
+  "quality_gates": ["lint", "unit_tests", "smoke_tests"],
+  "prod_requirements": {
+    "approvals": 1,
+    "rollback_plan": true,
+    "change_window": "business-hours",
+    "observability_checklist": ["error_rate", "latency_p95", "saturation"]
+  }
+}
+

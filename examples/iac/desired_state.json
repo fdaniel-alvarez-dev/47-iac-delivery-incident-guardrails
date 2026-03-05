@@ -1,0 +1,26 @@
+{
+  "resources": [
+    {
+      "id": "net-prod-vpc",
+      "type": "vpc",
+      "env": "prod",
+      "tags": {"owner": "platform", "env": "prod", "cost_center": "cc-1001"},
+      "config": {"cidr": "10.0.0.0/16"}
+    },
+    {
+      "id": "data-prod-bucket",
+      "type": "object_storage",
+      "env": "prod",
+      "tags": {"owner": "platform", "env": "prod", "cost_center": "cc-1001"},
+      "config": {"encryption": true, "public_access": false}
+    },
+    {
+      "id": "app-staging-svc",
+      "type": "service",
+      "env": "staging",
+      "tags": {"owner": "app-team", "env": "staging", "cost_center": "cc-2002"},
+      "config": {"replicas": 2, "healthcheck": "/healthz"}
+    }
+  ]
+}
+

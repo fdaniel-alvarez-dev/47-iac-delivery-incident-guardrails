@@ -1,0 +1,26 @@
+{
+  "resources": [
+    {
+      "id": "net-prod-vpc",
+      "type": "vpc",
+      "env": "prod",
+      "tags": {"owner": "platform", "env": "prod", "cost_center": "cc-1001"},
+      "config": {"cidr": "10.0.0.0/16"}
+    },
+    {
+      "id": "data-prod-bucket",
+      "type": "object_storage",
+      "env": "prod",
+      "tags": {"owner": "platform", "env": "prod"},
+      "config": {"encryption": false, "public_access": true}
+    },
+    {
+      "id": "orphan-prod-sg",
+      "type": "security_group",
+      "env": "prod",
+      "tags": {"owner": "unknown", "env": "prod", "cost_center": "cc-1001"},
+      "config": {"ingress": ["0.0.0.0/0:22"]}
+    }
+  ]
+}
+

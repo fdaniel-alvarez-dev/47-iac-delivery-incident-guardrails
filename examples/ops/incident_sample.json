@@ -1,0 +1,11 @@
+{
+  "incident_id": "INC-2026-0001",
+  "service": "portfolio-proof-service",
+  "severity": "SEV2",
+  "detected_at": "2026-03-01T12:00:00Z",
+  "mitigated_at": "2026-03-01T12:25:00Z",
+  "resolved_at": "2026-03-01T12:45:00Z",
+  "customer_impact": "Elevated 5xx for 15% of requests.",
+  "root_cause_summary": "Misconfigured storage policy caused auth failures under load."
+}
+
